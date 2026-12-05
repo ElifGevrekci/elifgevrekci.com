@@ -218,6 +218,25 @@ if (!ana.includes('<!--FOOTER-->')) throw new Error('index.html içinde <!--FOOT
 ana = ana.replace('<!--FOOTER-->', footerHTML(tumu));
 writeFileSync(join(OUT, 'index.html'), ana);
 
+// Salonlar ve her salon için ayrı sayfa (aynı uygulama, kendi başlığı ve açıklamasıyla)
+const ROOM_TEXT = {
+  Vita: 'Gündelik hayatın küçük mucizeleri, ritüeller ve duyular.', Sophia: 'Felsefe, bilim ve merakın sınırlarında sorular.',
+  Poiesis: 'Yazılar, öyküler, eskizler ve yaratım süreçleri.', Opus: 'İş analizi, mühendislik, veri ve teknoloji.',
+  Bibliotheca: 'Kitaplar, filmler ve tiyatro üzerine notlar.', Exploratio: 'Şehirler, yolculuklar ve keşifler.', Ego: 'Kimlik, dönüşüm ve kişisel denemeler.' };
+function kopyala(yol, baslik, aciklama) {
+  let s = ana.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(baslik)}</title>`)
+    .replace(/<meta name="description" content="[^"]*"\/>/, `<meta name="description" content="${esc(aciklama)}"/>`)
+    .replace(/<link rel="canonical" href="[^"]*"\/>/, `<link rel="canonical" href="${SITE}${yol}"/>`)
+    .replace(/<meta property="og:title" content="[^"]*"\/>/, `<meta property="og:title" content="${esc(baslik)}"/>`)
+    .replace(/<meta property="og:description" content="[^"]*"\/>/, `<meta property="og:description" content="${esc(aciklama)}"/>`)
+    .replace(/<meta property="og:url" content="[^"]*"\/>/, `<meta property="og:url" content="${SITE}${yol}"/>`);
+  const dosya = join(OUT, yol.slice(1) + '.html');
+  mkdirSync(join(dosya, '..'), { recursive: true });
+  writeFileSync(dosya, s);
+}
+kopyala('/salonlar', `Salonlar — ${cfg.ad} · ${cfg.marka}`, 'Yedi salon, yedi dünya: Vita, Sophia, Poiesis, Opus, Bibliotheca, Exploratio ve Ego.');
+for (const s of SALONLAR) kopyala('/salonlar/' + slugify(s.ad), `${s.ad} — ${s.alt} · ${cfg.ad}`, `${s.ad} salonu: ${ROOM_TEXT[s.ad]}`);
+
 for (const [i, y] of tumu.entries()) writeFileSync(join(OUT, 'yayinlar', y.slug + '.html'), yayinSayfasi(y, i, tumu));
 writeFileSync(join(OUT, 'yayinlar.html'), arsivSayfasi(tumu));
 writeFileSync(join(OUT, 'yayinlar.json'), JSON.stringify(tumu.map(y => ({ adres: '/yayinlar/' + y.slug, baslik: y.baslik, tarih: y.tarihHam, tarihYazi: tarihYaz(y.tarih), salon: y.salon.ad, seri: y.seri || '', ozet: y.ozet, sure: y.sure, kapak: y.kapak })), null, 1));

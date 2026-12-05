@@ -22,15 +22,5 @@
         }
       ]
     }
-  ],
-  "rewrites": [
-    {
-      "source": "/salonlar",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/salonlar/:salon",
-      "destination": "/index.html"
-    }
   ]
 }
