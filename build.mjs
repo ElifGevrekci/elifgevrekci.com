@@ -96,7 +96,7 @@ export function footerHTML(yayinlar) {
   return `<footer class="colophon" role="contentinfo">
 <div class="colo-top">
  <div class="colo-brand"><a href="/" class="colo-mark">${esc(cfg.marka)}</a><p>${esc(cfg.slogan)}</p>${cfg.motto ? `<small>${esc(cfg.motto)}</small>` : ''}</div>
- <nav class="colo-col" aria-label="Site"><h4>Ziyaret</h4><ul><li><a href="/">Atrium</a></li><li><a href="/salonlar">Salonlar</a></li><li><a href="/yayinlar">Yayınlar</a></li><li><a href="/#hakkimda">Hakkımda</a></li></ul></nav>
+ <nav class="colo-col" aria-label="Site"><h4>Ziyaret</h4><ul><li><a href="/">Atrium</a></li><li><a href="/salonlar">Salonlar</a></li><li><a href="/yayinlar">Yayınlar</a></li><li><a href="/hakkimda">Hakkımda</a></li></ul></nav>
  <nav class="colo-col" aria-label="Salonlar"><h4>Kalıcı sergi</h4><ul class="colo-salons">${SALONLAR.map((s, i) => `<li><a href="/salonlar/${slugify(s.ad)}"><i>${ROMA[i]}</i>${esc(s.ad)}</a></li>`).join('')}</ul></nav>
  <div class="colo-col"><h4>Son yayınlar</h4><ul class="colo-recent">${son}</ul></div>
  ${(sosyal || eposta) ? `<div class="colo-col"><h4>İletişim</h4><ul>${eposta}${sosyal}</ul></div>` : ''}
@@ -118,8 +118,8 @@ function sayfa({ baslik, aciklama, yol, gorsel, tur = 'website', ekHead = '', go
 <meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="${esc(cfg.marka)} yayınları" href="/rss.xml">
 <link rel="stylesheet" href="/assets/site.css">${ekHead}</head>
-<body class="yayin-sayfasi"><a id="top"></a>
-<header class="ybar"><a href="/" class="ybrand">${esc(cfg.marka)}</a><nav><a href="/salonlar">Salonlar</a><a href="/yayinlar">Yayınlar</a><a href="/#hakkimda">Hakkımda</a></nav></header>
+<body class="yayin-sayfasi"><script>try{if(localStorage.getItem('elifce-tema')==='karanlik')document.body.classList.add('night')}catch(e){}function temaDegistir(){const n=document.body.classList.toggle('night');try{localStorage.setItem('elifce-tema',n?'karanlik':'aydinlik')}catch(e){}}</script><a id="top"></a>
+<header class="ybar"><a href="/" class="ybrand">${esc(cfg.marka)}</a><nav><a href="/salonlar">Salonlar</a><a href="/yayinlar">Yayınlar</a><a href="/hakkimda">Hakkımda</a><button type="button" class="tema" onclick="temaDegistir()" aria-label="Aydınlık / karanlık tema">☾ / ☀</button></nav></header>
 ${govde}
 </body></html>`;
 }
@@ -182,6 +182,27 @@ b.forEach(x=>x.addEventListener('click',()=>f(x.dataset.f)));if(location.hash)f(
   return sayfa({ baslik: `Yayınlar — ${cfg.ad} · ${cfg.marka}`, aciklama: `${cfg.ad}'nin yazıları: yaşam, merak, yaratım, iş analizi ve teknoloji, kitaplar, yolculuklar ve kişisel denemeler.`, yol: '/yayinlar', govde });
 }
 
+
+function hakkimdaSayfasi(tumu) {
+  const ACIK = {
+    Vita: 'Gündelik hayatın küçük mucizeleri, ritüeller ve duyular.', Sophia: 'Felsefe, bilim ve merakın sınırlarında sorular.',
+    Poiesis: 'Yazılar, öyküler, eskizler ve yaratım süreçleri.', Opus: 'İş analizi, mühendislik, veri ve teknoloji.',
+    Bibliotheca: 'Kitaplar, filmler ve tiyatro üzerine notlar.', Exploratio: 'Şehirler, yolculuklar ve keşifler.', Ego: 'Kimlik, dönüşüm ve kişisel denemeler.' };
+  const govde = `<main class="hakkimda">
+<section class="hbaslik"><small>ELİFÇE / HAKKIMDA</small><h1>${esc(cfg.ad)}</h1>
+<p class="hgiris">İş analizi, teknoloji, edebiyat, sanat ve gündelik hayatın kesişiminde yaşayan bir meraklı. Elifçe, bu dünyaların bir araya geldiği kişisel müze.</p>
+<p>Endüstri mühendisiyim; iş analisti olarak çalışıyorum ve ${esc(cfg.konum)}'da yaşıyorum. Burada bir hayatın tamamlanmış hâlini değil, oluş hâlini sergiliyorum.</p>
+<nav class="hatla" aria-label="Bu sayfada"><a href="#salonlar">I · Salonlar</a><a href="#yayinlar">II · Yayınlar</a></nav></section>
+<section class="hbolum" id="salonlar"><div class="hbolum-bas"><small>I</small><h2>Salonlar</h2><p>Kalıcı sergi: hayatımın yedi alanı, yedi ayrı oda.</p></div>
+<div class="hsalonlar">${SALONLAR.map((s, i) => `<a class="hsalon" href="/salonlar/${slugify(s.ad)}" style="--c:${s.bg};--f:${s.fg}"><span>${ROMA[i]}</span><h3>${esc(s.ad)}</h3><em>${esc(s.alt)}</em><p>${esc(ACIK[s.ad])}</p><b>Salona gir →</b></a>`).join('')}</div></section>
+<section class="hbolum" id="yayinlar"><div class="hbolum-bas"><small>II</small><h2>Yayınlar</h2><p>Salonlardan çıkan yazılar: notlar, denemeler, okumalar ve projeler.</p></div>
+${tumu.length ? `<div class="ygrid">${tumu.slice(0, 6).map(kart).join('')}</div>` : '<p class="abos">İlk yayınlar hazırlanıyor. Çok yakında burada.</p>'}
+<p class="htumu"><a href="/yayinlar">Tüm yayınlar →</a></p></section>
+</main>
+${footerHTML(tumu)}`;
+  return sayfa({ baslik: `Hakkımda — ${cfg.ad} · ${cfg.marka}`, aciklama: `${cfg.ad} kimdir? Endüstri mühendisi ve iş analisti; elifçe. salonları ve yayınları.`, yol: '/hakkimda', govde });
+}
+
 function rss(tumu) {
   const x = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -199,6 +220,7 @@ function sitemap(tumu) {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${u('/', bugun)}
 ${u('/yayinlar', tumu[0]?.tarihHam || bugun)}
+${u('/hakkimda', bugun)}
 ${u('/salonlar', bugun)}
 ${SALONLAR.map(s => u('/salonlar/' + slugify(s.ad), bugun)).join('\n')}
 ${tumu.map(y => u('/yayinlar/' + y.slug, y.tarihHam)).join('\n')}
@@ -240,6 +262,7 @@ for (const s of SALONLAR) kopyala('/salonlar/' + slugify(s.ad), `${s.ad} — ${s
 
 for (const [i, y] of tumu.entries()) writeFileSync(join(OUT, 'yayinlar', y.slug + '.html'), yayinSayfasi(y, i, tumu));
 writeFileSync(join(OUT, 'yayinlar.html'), arsivSayfasi(tumu));
+writeFileSync(join(OUT, 'hakkimda.html'), hakkimdaSayfasi(tumu));
 writeFileSync(join(OUT, 'yayinlar.json'), JSON.stringify(tumu.map(y => ({ adres: '/yayinlar/' + y.slug, baslik: y.baslik, tarih: y.tarihHam, tarihYazi: tarihYaz(y.tarih), salon: y.salon.ad, seri: y.seri || '', ozet: y.ozet, sure: y.sure, kapak: y.kapak })), null, 1));
 writeFileSync(join(OUT, 'rss.xml'), rss(tumu));
 writeFileSync(join(OUT, 'sitemap.xml'), sitemap(tumu));
