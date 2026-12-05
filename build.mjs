@@ -192,15 +192,11 @@ function hakkimdaSayfasi(tumu) {
 <section class="hbaslik"><small>ELİFÇE / HAKKIMDA</small><h1>${esc(cfg.ad)}</h1>
 <p class="hgiris">İş analizi, teknoloji, edebiyat, sanat ve gündelik hayatın kesişiminde yaşayan bir meraklı. Elifçe, bu dünyaların bir araya geldiği kişisel müze.</p>
 <p>Endüstri mühendisiyim; iş analisti olarak çalışıyorum ve ${esc(cfg.konum)}'da yaşıyorum. Burada bir hayatın tamamlanmış hâlini değil, oluş hâlini sergiliyorum.</p>
-<nav class="hatla" aria-label="Bu sayfada"><a href="#salonlar">I · Salonlar</a><a href="#yayinlar">II · Yayınlar</a></nav></section>
-<section class="hbolum" id="salonlar"><div class="hbolum-bas"><small>I</small><h2>Salonlar</h2><p>Kalıcı sergi: hayatımın yedi alanı, yedi ayrı oda.</p></div>
-<div class="hsalonlar">${SALONLAR.map((s, i) => `<a class="hsalon" href="/salonlar/${slugify(s.ad)}" style="--c:${s.bg};--f:${s.fg}"><span>${ROMA[i]}</span><h3>${esc(s.ad)}</h3><em>${esc(s.alt)}</em><p>${esc(ACIK[s.ad])}</p><b>Salona gir →</b></a>`).join('')}</div></section>
-<section class="hbolum" id="yayinlar"><div class="hbolum-bas"><small>II</small><h2>Yayınlar</h2><p>Salonlardan çıkan yazılar: notlar, denemeler, okumalar ve projeler.</p></div>
-${tumu.length ? `<div class="ygrid">${tumu.slice(0, 6).map(kart).join('')}</div>` : '<p class="abos">İlk yayınlar hazırlanıyor. Çok yakında burada.</p>'}
-<p class="htumu"><a href="/yayinlar">Tüm yayınlar →</a></p></section>
+</section>
+
 </main>
 ${footerHTML(tumu)}`;
-  return sayfa({ baslik: `Hakkımda — ${cfg.ad} · ${cfg.marka}`, aciklama: `${cfg.ad} kimdir? Endüstri mühendisi ve iş analisti; elifçe. salonları ve yayınları.`, yol: '/hakkimda', govde });
+  return sayfa({ baslik: `Hakkımda — ${cfg.ad} · ${cfg.marka}`, aciklama: `${cfg.ad} kimdir? Endüstri mühendisi ve iş analisti; elifçe. kişisel müzesinin sahibi.`, yol: '/hakkimda', govde });
 }
 
 function rss(tumu) {
