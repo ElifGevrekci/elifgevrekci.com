@@ -94,3 +94,50 @@ footer.colophon{position:static!important;display:block!important;padding:0!impo
 @media(max-width:700px){.colo-top{grid-template-columns:1fr 1fr}.colo-brand{grid-column:1/-1}}
 .night footer.colophon{background:#170e16!important}
 .yayin,.arsiv{padding-bottom:90px}
+
+/* Tema düğmesi */
+.ybar .tema{font:600 12px Arial,sans-serif;background:#f4b943;color:#49252e;border:0;border-radius:30px;padding:10px 16px;cursor:pointer;min-height:36px}
+.ybar .tema:focus-visible{outline:3px solid #2945b8;outline-offset:2px}
+@media(max-width:560px){.ybar .tema{padding:8px 10px;font-size:11px}}
+
+/* Hakkımda */
+.hbaslik{background:#f9dfd5;color:#49252e;padding:clamp(48px,8vw,110px) max(7vw,18px) clamp(40px,5vw,64px);border-bottom:2px solid #49252e}
+.hbaslik small,.hbolum-bas small{font:600 11px Arial,sans-serif;letter-spacing:3px}
+.hbaslik h1{font-size:clamp(52px,10vw,140px);line-height:1;letter-spacing:-.06em;font-weight:normal;margin:18px 0 28px}
+.hbaslik p{font-size:clamp(18px,1.6vw,21px);line-height:1.6;max-width:680px;margin:0 0 16px}
+.hbaslik .hgiris{font-size:clamp(22px,2.4vw,30px);font-style:italic;line-height:1.4}
+.hatla{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.hatla a{font:600 13px Arial,sans-serif;text-decoration:none;border:2px solid #49252e;border-radius:40px;padding:11px 18px}
+.hatla a:hover{background:#49252e;color:#fff5e9}
+.hbolum{max-width:1240px;margin:0 auto;padding:clamp(50px,7vw,90px) max(5vw,18px) 0;scroll-margin-top:70px}
+.hbolum-bas{border-top:2px solid #49252e;padding-top:22px;margin-bottom:30px}
+.hbolum-bas h2{font-size:clamp(44px,7vw,96px);font-weight:normal;font-style:italic;line-height:1;margin:10px 0 14px}
+.hbolum-bas p{font-size:19px;font-style:italic;margin:0}
+.hsalonlar{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}
+.hsalon{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:var(--c);color:var(--f);padding:24px 22px;min-height:230px;border-radius:120px 120px 0 0;transition:transform .2s}
+.hsalon:hover,.hsalon:focus-visible{transform:translateY(-6px);outline:none}
+.hsalon span{font:600 12px Arial,sans-serif;letter-spacing:2px;text-align:center;margin-top:26px}
+.hsalon h3{font-size:34px;font-weight:normal;margin:4px 0 0;text-align:center}
+.hsalon em{text-align:center;font-size:16px}
+.hsalon p{font-size:15px;line-height:1.5;margin:10px 0 0;opacity:.9}
+.hsalon b{margin-top:auto;padding-top:12px;font:600 12px Arial,sans-serif;letter-spacing:1px}
+.htumu{margin-top:26px;font-size:19px}.htumu a{font-weight:bold}
+.hakkimda{padding-bottom:90px}
+
+/* Karanlık tema (yayın, arşiv, hakkımda) */
+.yayin-sayfasi.night{background:#21191e;color:#f3e6d8}
+.night .ybar{background:#21191e;color:#f9dfd5;border-bottom-color:#f9dfd555}
+.night .ybar nav a{background:#f9dfd5;color:#49252e}
+.night .ykart,.night .ygez a{background:#2c2126;color:#f3e6d8;border-color:#f9dfd5}
+.night .ygez a{box-shadow:6px 6px 0 #f9dfd5}
+.night .ykart-salon{color:var(--v,#f4b943)}
+.night .ymetin h2,.night .ymetin>p:first-of-type::first-letter,.night .ymetin hr::after{color:var(--v,#f4b943)}
+.night .ymetin a{color:#9fb6ff}
+.night .ymetin code{background:#3a2c32}
+.night .ymetin img,.night .ykapak img{border-color:#2c2126}
+.night .afiltre button{background:#2c2126;color:#f3e6d8;border-color:#f9dfd5}
+.night .afiltre button[aria-pressed=true]{background:var(--c,#f9dfd5);border-color:var(--c,#f9dfd5);color:#fff}
+.night .abaslik{background:#170e16}
+.night .hbaslik{background:#2c2126;color:#f9dfd5;border-bottom-color:#f9dfd555}
+.night .hatla a{border-color:#f9dfd5}.night .hatla a:hover{background:#f9dfd5;color:#49252e}
+.night .hbolum-bas{border-top-color:#f9dfd555}
