@@ -95,9 +95,9 @@ export function footerHTML(yayinlar) {
     || '<li class="bos">İlk yayınlar yolda.</li>';
   return `<footer class="colophon" role="contentinfo">
 <div class="colo-top">
- <div class="colo-brand"><a href="/" class="colo-mark">${esc(cfg.marka)}</a><p>${esc(cfg.slogan)}</p><small>${esc(cfg.motto)}</small></div>
- <nav class="colo-col" aria-label="Site"><h4>Ziyaret</h4><ul><li><a href="/">Atrium</a></li><li><a href="/#salonlar">Salonlar</a></li><li><a href="/yayinlar">Yayınlar</a></li><li><a href="/#hakkimda">Hakkımda</a></li></ul></nav>
- <nav class="colo-col" aria-label="Salonlar"><h4>Kalıcı sergi</h4><ul class="colo-salons">${SALONLAR.map((s, i) => `<li><a href="/#salon-${slugify(s.ad)}"><i>${ROMA[i]}</i>${esc(s.ad)}</a></li>`).join('')}</ul></nav>
+ <div class="colo-brand"><a href="/" class="colo-mark">${esc(cfg.marka)}</a><p>${esc(cfg.slogan)}</p>${cfg.motto ? `<small>${esc(cfg.motto)}</small>` : ''}</div>
+ <nav class="colo-col" aria-label="Site"><h4>Ziyaret</h4><ul><li><a href="/">Atrium</a></li><li><a href="/salonlar">Salonlar</a></li><li><a href="/yayinlar">Yayınlar</a></li><li><a href="/#hakkimda">Hakkımda</a></li></ul></nav>
+ <nav class="colo-col" aria-label="Salonlar"><h4>Kalıcı sergi</h4><ul class="colo-salons">${SALONLAR.map((s, i) => `<li><a href="/salonlar/${slugify(s.ad)}"><i>${ROMA[i]}</i>${esc(s.ad)}</a></li>`).join('')}</ul></nav>
  <div class="colo-col"><h4>Son yayınlar</h4><ul class="colo-recent">${son}</ul></div>
  ${(sosyal || eposta) ? `<div class="colo-col"><h4>İletişim</h4><ul>${eposta}${sosyal}</ul></div>` : ''}
 </div>
@@ -119,7 +119,7 @@ function sayfa({ baslik, aciklama, yol, gorsel, tur = 'website', ekHead = '', go
 <link rel="alternate" type="application/rss+xml" title="${esc(cfg.marka)} yayınları" href="/rss.xml">
 <link rel="stylesheet" href="/assets/site.css">${ekHead}</head>
 <body class="yayin-sayfasi"><a id="top"></a>
-<header class="ybar"><a href="/" class="ybrand">${esc(cfg.marka)}</a><nav><a href="/#salonlar">Salonlar</a><a href="/yayinlar">Yayınlar</a><a href="/#hakkimda">Hakkımda</a></nav></header>
+<header class="ybar"><a href="/" class="ybrand">${esc(cfg.marka)}</a><nav><a href="/salonlar">Salonlar</a><a href="/yayinlar">Yayınlar</a><a href="/#hakkimda">Hakkımda</a></nav></header>
 ${govde}
 </body></html>`;
 }
@@ -141,7 +141,7 @@ function yayinSayfasi(y, i, tumu) {
     author: { '@type': 'Person', name: cfg.ad, url: SITE + '/' }, publisher: { '@type': 'Person', name: cfg.ad } };
   const govde = `<main class="yayin" style="--c:${y.salon.bg};--f:${y.salon.fg};--v:${y.salon.vurgu}">
 <section class="ybaslik">
- <nav class="yiz" aria-label="Konum"><a href="/">Atrium</a> / <a href="/#salon-${slugify(y.salon.ad)}">${ROMA[si]} · ${esc(y.salon.ad)}</a>${y.seri ? ` / <span>${esc(y.seri)}</span>` : ''}</nav>
+ <nav class="yiz" aria-label="Konum"><a href="/">Atrium</a> / <a href="/salonlar/${slugify(y.salon.ad)}">${ROMA[si]} · ${esc(y.salon.ad)}</a>${y.seri ? ` / <span>${esc(y.seri)}</span>` : ''}</nav>
  <h1>${esc(y.baslik)}</h1>
  <p class="yozet">${esc(y.ozet)}</p>
  <div class="ymeta"><time datetime="${y.tarihHam}">${tarihYaz(y.tarih)}</time><span>${y.sure} dk okuma</span><span>${esc(y.salon.alt)}</span></div>
@@ -199,6 +199,8 @@ function sitemap(tumu) {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${u('/', bugun)}
 ${u('/yayinlar', tumu[0]?.tarihHam || bugun)}
+${u('/salonlar', bugun)}
+${SALONLAR.map(s => u('/salonlar/' + slugify(s.ad), bugun)).join('\n')}
 ${tumu.map(y => u('/yayinlar/' + y.slug, y.tarihHam)).join('\n')}
 </urlset>`;
 }
