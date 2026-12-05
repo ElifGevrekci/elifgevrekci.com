@@ -122,7 +122,7 @@ footer.colophon{position:static!important;display:block!important;padding:0!impo
 .hsalon p{font-size:15px;line-height:1.5;margin:10px 0 0;opacity:.9}
 .hsalon b{margin-top:auto;padding-top:12px;font:600 12px Arial,sans-serif;letter-spacing:1px}
 .htumu{margin-top:26px;font-size:19px}.htumu a{font-weight:bold}
-.hakkimda{padding-bottom:90px}
+.hakkimda{padding-bottom:0}.hakkimda .hbaslik{border-bottom:0;padding-bottom:clamp(70px,9vw,120px)}
 
 /* Karanlık tema (yayın, arşiv, hakkımda) */
 .yayin-sayfasi.night{background:#21191e;color:#f3e6d8}
