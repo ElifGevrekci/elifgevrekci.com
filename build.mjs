@@ -115,7 +115,7 @@ function sayfa({ baslik, aciklama, yol, gorsel, tur = 'website', ekHead = '', go
 <link rel="canonical" href="${url}"><meta name="theme-color" content="${tema}">
 <meta property="og:site_name" content="${esc(cfg.marka)}"><meta property="og:title" content="${esc(baslik)}"><meta property="og:description" content="${esc(aciklama)}">
 <meta property="og:url" content="${url}"><meta property="og:type" content="${tur}"><meta property="og:locale" content="tr_TR"><meta property="og:image" content="${esc(gorsel || SITE + '/img/cover.webp')}">
-<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="${ICON}">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="${esc(cfg.marka)} yayınları" href="/rss.xml">
 <link rel="stylesheet" href="/assets/site.css">${ekHead}</head>
 <body class="yayin-sayfasi"><a id="top"></a>
@@ -211,6 +211,7 @@ rmSync(OUT, { recursive: true, force: true });
 mkdirSync(join(OUT, 'yayinlar'), { recursive: true });
 cpSync(join(ROOT, 'img'), join(OUT, 'img'), { recursive: true });
 cpSync(join(ROOT, 'assets'), join(OUT, 'assets'), { recursive: true });
+cpSync(join(ROOT, 'assets', 'favicon.ico'), join(OUT, 'favicon.ico'));
 
 // Ana sayfa: footer ve yayın listesini yerleştir
 let ana = readFileSync(join(ROOT, 'index.html'), 'utf8');
