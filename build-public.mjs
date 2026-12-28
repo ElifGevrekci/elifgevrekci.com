@@ -37,6 +37,14 @@ export function enhancePublic(files,{optimizations=new Map(),heroVariants=[]}={}
  if(issues.length)routes['#/hayret']=routes['#/hayret/'+issues[0].id];
  const routeScript='const ELIF_ROUTES='+asJson(routes)+';\n';
  let routeSource=tail.match(/<script>(const rooms=[\s\S]*?)<\/script>/)?.[1];if(!routeSource)throw Error('App source missing');
+ // V13: retire only the visitor collage maker; retain the creative salon and other exhibitions.
+ const collageCard=`<a href="#/gecici-sergiler/kolaj">'+art(2,'v36-ex-art')+'<h3>Bir kolajın başına geç</h3><p>Kendi eserini oluştur, katmanları değiştir ve indir.</p><span>Atölyeyi aç ↗</span></a>`;
+ const retiredRoute="else if(kind==='gecici-sergiler'&&part[1]==='kolaj'){view=routePage(atelierRoomHTML(),'#/gecici-sergiler','Geçici sergiler');title='Kolaj masası · Elifçe'}";
+ if(routeSource.split(collageCard).length!==3||!routeSource.includes(retiredRoute))throw Error('Collage retirement: unexpected app source');
+ routeSource=routeSource.replaceAll(collageCard,'')
+  .replace(retiredRoute,"else if(kind==='gecici-sergiler'&&part[1]==='kolaj'){return go('#/gecici-sergiler')}")
+  .replace("index===2?'#/gecici-sergiler/kolaj':index===4?", "index===4?")
+  .replace("index===2?atelierRoomHTML()", "index===2?edRoomHTML(index)");
  const oldCurrent="function currentRoute(){let h=location.hash;if(!h||h==='#top'||h==='#main')return '#/';return h.startsWith('#/')?h:'#/'}";
  const oldGo="function go(hash){if(location.hash===hash)renderRoute();else location.hash=hash}";
  if(!routeSource.includes(oldCurrent)||!routeSource.includes(oldGo))throw Error('Router version mismatch');
