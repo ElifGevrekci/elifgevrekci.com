@@ -1,0 +1,204 @@
+{
+  "format": 1,
+  "createdAt": "2026-12-28T05:50:04.905Z",
+  "articles": [
+    {
+      "id": "first",
+      "title": "Bir Hayata Sığmayan Hayatlar",
+      "slug": "bir-hayata-sigmayan-hayatlar"
+    }
+  ],
+  "issues": [
+    {
+      "id": "2027-01",
+      "title": "Güzelliğin Ahlakı"
+    }
+  ],
+  "files": [
+    {
+      "name": "favicon.png",
+      "bytes": 4276,
+      "sha256": "b81a9db6a69430d1656342527b405bf8414018e547e320be07edd2833713a99b"
+    },
+    {
+      "name": "favicon.ico",
+      "bytes": 6153,
+      "sha256": "bc8c6286584a8c368eb8bbffab77bfd9c7fe1ff23d9d6a84f52b85929f409ba9"
+    },
+    {
+      "name": "bir-hayata-sigmayan-hayatlar.webp",
+      "bytes": 611634,
+      "sha256": "0c747a23227d77e63fd356d25c4d6cf0338923e8fbc2213915c95570efde211a"
+    },
+    {
+      "name": "Hayret-Mecmuasi-Ocak-2027.pdf",
+      "bytes": 17716495,
+      "sha256": "8dccc741229192bbd5ae8072ca63231a0a781c06f94a19c12b222aedbbb463d5"
+    },
+    {
+      "name": "assets/4188c3de4cc7bd7684c31e55edd42a9a4a636cd6213a0a806dd9797562538941.webp",
+      "bytes": 593760,
+      "sha256": "4188c3de4cc7bd7684c31e55edd42a9a4a636cd6213a0a806dd9797562538941"
+    },
+    {
+      "name": "assets/70cc43c0309bfd12b7e843a628ffd792447df938e0a819efb0d3d112be6cb40b.webp",
+      "bytes": 800484,
+      "sha256": "70cc43c0309bfd12b7e843a628ffd792447df938e0a819efb0d3d112be6cb40b"
+    },
+    {
+      "name": "assets/3a9e59a4a8e529dd38fe6e8179ced649243182a74e6236cdd0ee85c8c6e4ef08.webp",
+      "bytes": 713350,
+      "sha256": "3a9e59a4a8e529dd38fe6e8179ced649243182a74e6236cdd0ee85c8c6e4ef08"
+    },
+    {
+      "name": "assets/069588c008a36ada9912bd59d71bf4c81d9ffd8d78990a5939c75b6daaaabeab.png",
+      "bytes": 2743455,
+      "sha256": "069588c008a36ada9912bd59d71bf4c81d9ffd8d78990a5939c75b6daaaabeab"
+    },
+    {
+      "name": "assets/c660eaeafa90fbed53ddff2649a02d59f3a77bc97793057192f7a3fc5cbc5327.png",
+      "bytes": 3082349,
+      "sha256": "c660eaeafa90fbed53ddff2649a02d59f3a77bc97793057192f7a3fc5cbc5327"
+    },
+    {
+      "name": "assets/63bfbb8eabd81e9171d92d8efbf6af490bf306f6130332bfcef739419dd2ce05.webp",
+      "bytes": 461428,
+      "sha256": "63bfbb8eabd81e9171d92d8efbf6af490bf306f6130332bfcef739419dd2ce05"
+    },
+    {
+      "name": "assets/360cd79da66a079c6e757ef8319a7b43a14d5a24eccae3f259520f472cea801d.webp",
+      "bytes": 315452,
+      "sha256": "360cd79da66a079c6e757ef8319a7b43a14d5a24eccae3f259520f472cea801d"
+    },
+    {
+      "name": "assets/c3a3cf033b0e7aac5add13234a006fd9238511c40db1d5567920c90cc559cb4c.webp",
+      "bytes": 193096,
+      "sha256": "c3a3cf033b0e7aac5add13234a006fd9238511c40db1d5567920c90cc559cb4c"
+    },
+    {
+      "name": "assets/e42e30f6ff5b14dae452deaf7ca2d841ec14fc9caa90a755c054a2a080dba277.webp",
+      "bytes": 246404,
+      "sha256": "e42e30f6ff5b14dae452deaf7ca2d841ec14fc9caa90a755c054a2a080dba277"
+    },
+    {
+      "name": "assets/46146d768c2a363826b233ddd5e74f9ddf4c663c5949742986970e80aa2d3d96.webp",
+      "bytes": 204962,
+      "sha256": "46146d768c2a363826b233ddd5e74f9ddf4c663c5949742986970e80aa2d3d96"
+    },
+    {
+      "name": "assets/f9ccb06d75dc0f5e1d2daaf13d0550dca840eebff869b721370b88dc9b8827cd.webp",
+      "bytes": 160690,
+      "sha256": "f9ccb06d75dc0f5e1d2daaf13d0550dca840eebff869b721370b88dc9b8827cd"
+    },
+    {
+      "name": "assets/fd1849c857f2835596dc0c41a8caa8e81870ce70c2b3f079ab5a3e12f1877bf7.webp",
+      "bytes": 179218,
+      "sha256": "fd1849c857f2835596dc0c41a8caa8e81870ce70c2b3f079ab5a3e12f1877bf7"
+    },
+    {
+      "name": "assets/484e1f014d327a3273437d1a9b7d9f5fa5319c48f8c20c04d5b58c1d7890934c.webp",
+      "bytes": 161996,
+      "sha256": "484e1f014d327a3273437d1a9b7d9f5fa5319c48f8c20c04d5b58c1d7890934c"
+    },
+    {
+      "name": "assets/daf0ca9e8a115750961db6d278f9dccdb862b8f58e9bd3380e73ec5378f1881d.webp",
+      "bytes": 119926,
+      "sha256": "daf0ca9e8a115750961db6d278f9dccdb862b8f58e9bd3380e73ec5378f1881d"
+    },
+    {
+      "name": "assets/95148da87935b138ed6770befcbb661b72dffbf6e826be1dd9f234b4f44e300e.webp",
+      "bytes": 220200,
+      "sha256": "95148da87935b138ed6770befcbb661b72dffbf6e826be1dd9f234b4f44e300e"
+    },
+    {
+      "name": "assets/5b9b5baba0dc1f9e066d165a0f7a8cbb2561dc73e2fa40f13e12c899e279162e.webp",
+      "bytes": 93322,
+      "sha256": "5b9b5baba0dc1f9e066d165a0f7a8cbb2561dc73e2fa40f13e12c899e279162e"
+    },
+    {
+      "name": "assets/dc06fcc02819dd83d61fdad6df4382547cb14e314d6fd9ebf6dd804c68ac6b53.webp",
+      "bytes": 171738,
+      "sha256": "dc06fcc02819dd83d61fdad6df4382547cb14e314d6fd9ebf6dd804c68ac6b53"
+    },
+    {
+      "name": "assets/d338f8aa080d13236ee4c686b3060bebce5b896faeeb126e5c2dc505534919e1.webp",
+      "bytes": 122194,
+      "sha256": "d338f8aa080d13236ee4c686b3060bebce5b896faeeb126e5c2dc505534919e1"
+    },
+    {
+      "name": "assets/3305bc2ef40b1e604c9db8f25ba127c3c9f3f387f5166273cf99aa6f7b3bb1dd.webp",
+      "bytes": 163504,
+      "sha256": "3305bc2ef40b1e604c9db8f25ba127c3c9f3f387f5166273cf99aa6f7b3bb1dd"
+    },
+    {
+      "name": "assets/0a8d7a23fac8b935ad3a8608e424c88043fbb67769bf0e70b6ef7576832e6fa7.webp",
+      "bytes": 197566,
+      "sha256": "0a8d7a23fac8b935ad3a8608e424c88043fbb67769bf0e70b6ef7576832e6fa7"
+    },
+    {
+      "name": "assets/ff52f25e548c452532c741d3afdfae582efd82828852b02f8e340f0110eacd2d.webp",
+      "bytes": 243882,
+      "sha256": "ff52f25e548c452532c741d3afdfae582efd82828852b02f8e340f0110eacd2d"
+    },
+    {
+      "name": "assets/0f1c19b872d8f3f715adefdef40d3f6a564429a8c86868fd0d0e3ce0d8f37e06.webp",
+      "bytes": 150580,
+      "sha256": "0f1c19b872d8f3f715adefdef40d3f6a564429a8c86868fd0d0e3ce0d8f37e06"
+    },
+    {
+      "name": "assets/31a2ad5116d1eba8c431c3815632d8464bce73792d3ebc232383541f71765180.webp",
+      "bytes": 214316,
+      "sha256": "31a2ad5116d1eba8c431c3815632d8464bce73792d3ebc232383541f71765180"
+    },
+    {
+      "name": "assets/99c74834decc4b196df9b81813855510de66d3de368e080cb2651aea755b0f7e.webp",
+      "bytes": 99372,
+      "sha256": "99c74834decc4b196df9b81813855510de66d3de368e080cb2651aea755b0f7e"
+    },
+    {
+      "name": "assets/8d9f583bd9de224edde101cda18e16dc03f422b56743bec5270314f15c1b2713.webp",
+      "bytes": 127338,
+      "sha256": "8d9f583bd9de224edde101cda18e16dc03f422b56743bec5270314f15c1b2713"
+    },
+    {
+      "name": "assets/a91bd3ce56693031ad7b2f2b31349ccd4d404cdbb01e884f78c4c6e9939a211b.webp",
+      "bytes": 462848,
+      "sha256": "a91bd3ce56693031ad7b2f2b31349ccd4d404cdbb01e884f78c4c6e9939a211b"
+    },
+    {
+      "name": "index.html",
+      "bytes": 793894,
+      "sha256": "ac03c147c6a5f70e87a0c651a692cb7bfb0c1ad1a4531198974e8c52728b7cd4"
+    },
+    {
+      "name": "cms-public.js",
+      "bytes": 20427,
+      "sha256": "81e8bd1e634b5b3bd13443313d67b23a16f706b493917502d39037012a3597c1"
+    },
+    {
+      "name": "content/articles.json",
+      "bytes": 4137,
+      "sha256": "54653bc33b5a82dd112c16cb711c3540612fdf817e4fd59d9dac049f113e4dd2"
+    },
+    {
+      "name": "content/hayret/2027-01/issue.pdf",
+      "bytes": 17716495,
+      "sha256": "8dccc741229192bbd5ae8072ca63231a0a781c06f94a19c12b222aedbbb463d5"
+    },
+    {
+      "name": "content/issues.json",
+      "bytes": 305,
+      "sha256": "8e4a7be8dad249e288b39a367e411173c7aac78e72c44003d065dca123232393"
+    },
+    {
+      "name": "rss.xml",
+      "bytes": 546,
+      "sha256": "5fa50e7048244e3d968cf4ccfaf9d53cee8816e53d4d2f9d0ea7abcac85c6233"
+    },
+    {
+      "name": "vercel.json",
+      "bytes": 41,
+      "sha256": "4abaa54e9aa2aaccf6e5f9772222f9ff240f103b28320ce7baa0fdd59a993611"
+    }
+  ]
+}
