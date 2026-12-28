@@ -17,13 +17,13 @@
   "files": [
     {
       "name": "favicon.png",
-      "bytes": 4276,
-      "sha256": "b81a9db6a69430d1656342527b405bf8414018e547e320be07edd2833713a99b"
+      "bytes": 2932,
+      "sha256": "0cd92d834dd70ddc52683fdaf12e28bd82bc25a0d524dcd2c2807ff63036d67c"
     },
     {
       "name": "favicon.ico",
-      "bytes": 6153,
-      "sha256": "bc8c6286584a8c368eb8bbffab77bfd9c7fe1ff23d9d6a84f52b85929f409ba9"
+      "bytes": 11164,
+      "sha256": "2e36033272ae5d83742f59b1bf4acfa4c3f848fab2711b21a77bd07d60206133"
     },
     {
       "name": "bir-hayata-sigmayan-hayatlar.webp",
@@ -167,18 +167,18 @@
     },
     {
       "name": "index.html",
-      "bytes": 793894,
-      "sha256": "ac03c147c6a5f70e87a0c651a692cb7bfb0c1ad1a4531198974e8c52728b7cd4"
+      "bytes": 793849,
+      "sha256": "842bd43bbd01d51da870df537c1d122e664f40637d28f3fc4088a2e9e963599d"
     },
     {
       "name": "cms-public.js",
-      "bytes": 20427,
-      "sha256": "81e8bd1e634b5b3bd13443313d67b23a16f706b493917502d39037012a3597c1"
+      "bytes": 20423,
+      "sha256": "423675356a3a68338b3ba21bb351d84b5dc2894d607c76c886f3f130f8427ea3"
     },
     {
       "name": "content/articles.json",
-      "bytes": 4137,
-      "sha256": "54653bc33b5a82dd112c16cb711c3540612fdf817e4fd59d9dac049f113e4dd2"
+      "bytes": 4134,
+      "sha256": "29ff3455f6ba8a4a3102820c8150da89c653cfdcbd1ed5304c43707c3c4bf69f"
     },
     {
       "name": "content/hayret/2027-01/issue.pdf",
@@ -192,8 +192,8 @@
     },
     {
       "name": "rss.xml",
-      "bytes": 546,
-      "sha256": "5fa50e7048244e3d968cf4ccfaf9d53cee8816e53d4d2f9d0ea7abcac85c6233"
+      "bytes": 544,
+      "sha256": "777205a28d6916b6126dd685ad302dbca3b9e7b65736ae7af046d609e385dfd5"
     },
     {
       "name": "vercel.json",
