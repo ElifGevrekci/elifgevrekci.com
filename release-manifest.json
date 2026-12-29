@@ -4,7 +4,7 @@
   "articles": [
     {
       "id": "first",
-      "title": "Bir Hayata Sığmayan Hayatlar",
+      "title": "Bir Hayatı Çoğaltmak",
       "slug": "bir-hayata-sigmayan-hayatlar"
     }
   ],
@@ -167,8 +167,8 @@
     },
     {
       "name": "index.html",
-      "bytes": 793849,
-      "sha256": "842bd43bbd01d51da870df537c1d122e664f40637d28f3fc4088a2e9e963599d"
+      "bytes": 793882,
+      "sha256": "b947fb443a0008f41c3c80ff86ed68d61a92f7200d02a7cbb0c70dbd2c0f54a2"
     },
     {
       "name": "cms-public.js",
@@ -177,8 +177,8 @@
     },
     {
       "name": "content/articles.json",
-      "bytes": 4134,
-      "sha256": "29ff3455f6ba8a4a3102820c8150da89c653cfdcbd1ed5304c43707c3c4bf69f"
+      "bytes": 4133,
+      "sha256": "ffb531f2276aa99c7df3e1a894a38419bc48740b3f89485ff40949a2760f16b1"
     },
     {
       "name": "content/hayret/2027-01/issue.pdf",
@@ -192,8 +192,8 @@
     },
     {
       "name": "rss.xml",
-      "bytes": 544,
-      "sha256": "777205a28d6916b6126dd685ad302dbca3b9e7b65736ae7af046d609e385dfd5"
+      "bytes": 568,
+      "sha256": "e7ae97e5b85e9418315a033480a9545c5a62a2eb626d28c193801fb2f779c595"
     },
     {
       "name": "vercel.json",
