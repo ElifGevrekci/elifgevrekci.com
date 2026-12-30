@@ -32,8 +32,8 @@
     },
     {
       "name": "Hayret-Mecmuasi-Ocak-2027.pdf",
-      "bytes": 17716495,
-      "sha256": "8dccc741229192bbd5ae8072ca63231a0a781c06f94a19c12b222aedbbb463d5"
+      "bytes": 17800510,
+      "sha256": "0fed4fd5436178d9e6180fbff4ca3284822da386c71a5864351ffd191d38eea6"
     },
     {
       "name": "assets/4188c3de4cc7bd7684c31e55edd42a9a4a636cd6213a0a806dd9797562538941.webp",
@@ -81,9 +81,9 @@
       "sha256": "e42e30f6ff5b14dae452deaf7ca2d841ec14fc9caa90a755c054a2a080dba277"
     },
     {
-      "name": "assets/46146d768c2a363826b233ddd5e74f9ddf4c663c5949742986970e80aa2d3d96.webp",
-      "bytes": 204962,
-      "sha256": "46146d768c2a363826b233ddd5e74f9ddf4c663c5949742986970e80aa2d3d96"
+      "name": "assets/7cd14b61cfe2cd9c998b985d5f3c38ce8e3d06e9bf2ed2b22d8d401b1c1b0551.webp",
+      "bytes": 240894,
+      "sha256": "7cd14b61cfe2cd9c998b985d5f3c38ce8e3d06e9bf2ed2b22d8d401b1c1b0551"
     },
     {
       "name": "assets/f9ccb06d75dc0f5e1d2daaf13d0550dca840eebff869b721370b88dc9b8827cd.webp",
@@ -106,14 +106,14 @@
       "sha256": "daf0ca9e8a115750961db6d278f9dccdb862b8f58e9bd3380e73ec5378f1881d"
     },
     {
-      "name": "assets/95148da87935b138ed6770befcbb661b72dffbf6e826be1dd9f234b4f44e300e.webp",
-      "bytes": 220200,
-      "sha256": "95148da87935b138ed6770befcbb661b72dffbf6e826be1dd9f234b4f44e300e"
+      "name": "assets/1e28edb25bbd2045b765e902e58ca4ff4efbad0b98e376219fa28ff40e5bddf2.webp",
+      "bytes": 271752,
+      "sha256": "1e28edb25bbd2045b765e902e58ca4ff4efbad0b98e376219fa28ff40e5bddf2"
     },
     {
-      "name": "assets/5b9b5baba0dc1f9e066d165a0f7a8cbb2561dc73e2fa40f13e12c899e279162e.webp",
-      "bytes": 93322,
-      "sha256": "5b9b5baba0dc1f9e066d165a0f7a8cbb2561dc73e2fa40f13e12c899e279162e"
+      "name": "assets/608e18ab3d98072fc2799cda131d59c5e9de6a3cabed374d5c23a3a487a2c541.webp",
+      "bytes": 117064,
+      "sha256": "608e18ab3d98072fc2799cda131d59c5e9de6a3cabed374d5c23a3a487a2c541"
     },
     {
       "name": "assets/dc06fcc02819dd83d61fdad6df4382547cb14e314d6fd9ebf6dd804c68ac6b53.webp",
@@ -156,9 +156,9 @@
       "sha256": "99c74834decc4b196df9b81813855510de66d3de368e080cb2651aea755b0f7e"
     },
     {
-      "name": "assets/8d9f583bd9de224edde101cda18e16dc03f422b56743bec5270314f15c1b2713.webp",
-      "bytes": 127338,
-      "sha256": "8d9f583bd9de224edde101cda18e16dc03f422b56743bec5270314f15c1b2713"
+      "name": "assets/3063fd73ccf9946bb23931a18cd89dc6a169fa7bc6bfe88effd91f4c43cb34f5.webp",
+      "bytes": 140090,
+      "sha256": "3063fd73ccf9946bb23931a18cd89dc6a169fa7bc6bfe88effd91f4c43cb34f5"
     },
     {
       "name": "assets/a91bd3ce56693031ad7b2f2b31349ccd4d404cdbb01e884f78c4c6e9939a211b.webp",
@@ -167,8 +167,8 @@
     },
     {
       "name": "index.html",
-      "bytes": 793882,
-      "sha256": "b947fb443a0008f41c3c80ff86ed68d61a92f7200d02a7cbb0c70dbd2c0f54a2"
+      "bytes": 794123,
+      "sha256": "377efdb9dd3e8bbcfe540c2c98d578591d0e64a4d017cb18ae7de2c77e8865c9"
     },
     {
       "name": "cms-public.js",
@@ -182,8 +182,8 @@
     },
     {
       "name": "content/hayret/2027-01/issue.pdf",
-      "bytes": 17716495,
-      "sha256": "8dccc741229192bbd5ae8072ca63231a0a781c06f94a19c12b222aedbbb463d5"
+      "bytes": 17800510,
+      "sha256": "0fed4fd5436178d9e6180fbff4ca3284822da386c71a5864351ffd191d38eea6"
     },
     {
       "name": "content/issues.json",
