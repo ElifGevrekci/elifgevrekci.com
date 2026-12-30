@@ -167,8 +167,8 @@
     },
     {
       "name": "index.html",
-      "bytes": 794123,
-      "sha256": "377efdb9dd3e8bbcfe540c2c98d578591d0e64a4d017cb18ae7de2c77e8865c9"
+      "bytes": 797371,
+      "sha256": "3081442ee1d379b60331141e28e00fbae43716618012f555cc61f70cc3d8df27"
     },
     {
       "name": "cms-public.js",
@@ -177,8 +177,8 @@
     },
     {
       "name": "content/articles.json",
-      "bytes": 4133,
-      "sha256": "ffb531f2276aa99c7df3e1a894a38419bc48740b3f89485ff40949a2760f16b1"
+      "bytes": 7363,
+      "sha256": "72afc2be128679a060a1d257de46b445b632a714fa081fd89bd7bbd94e2a6c08"
     },
     {
       "name": "content/hayret/2027-01/issue.pdf",
